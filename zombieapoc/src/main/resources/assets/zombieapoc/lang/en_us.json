@@ -1,0 +1,13 @@
+{
+ "item.zombieapoc.pistol": "Pistol",
+ "item.zombieapoc.shotgun": "Shotgun",
+ "item.zombieapoc.bat": "Bat",
+ "item.zombieapoc.shotgun_shell": "Shotgun Shell",
+ "item.zombieapoc.bullet": "Bullet",
+ "item.zombieapoc.antidote": "Antidote",
+ "item.zombieapoc.medkit": "Medkit",
+ "effect.zombieapoc.infection": "Infection",
+ "entity.zombieapoc.teammate": "Teammate",
+ "key.zombieapoc.menu": "Teammates menu",
+ "key.category.zombieapoc.main": "Zombie Apocalypse"
+}

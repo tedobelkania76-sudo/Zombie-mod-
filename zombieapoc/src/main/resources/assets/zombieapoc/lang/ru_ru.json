@@ -1,0 +1,13 @@
+{
+ "item.zombieapoc.pistol": "Пистолет",
+ "item.zombieapoc.shotgun": "Дробовик",
+ "item.zombieapoc.bat": "Бита",
+ "item.zombieapoc.shotgun_shell": "Патрон для дробовика",
+ "item.zombieapoc.bullet": "Пистолетный патрон",
+ "item.zombieapoc.antidote": "Антидот",
+ "item.zombieapoc.medkit": "Аптечка",
+ "effect.zombieapoc.infection": "Заражение",
+ "entity.zombieapoc.teammate": "Союзник",
+ "key.zombieapoc.menu": "Меню союзников",
+ "key.category.zombieapoc.main": "Zombie Apocalypse"
+}

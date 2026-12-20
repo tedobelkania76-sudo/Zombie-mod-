@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "zombieapoc",
+  "version": "${version}",
+  "name": "Zombie Apocalypse",
+  "description": "Волны зомби по ночам, оружие, заражение и лут в сундуках.",
+  "authors": [],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zombieapoc.ZombieApocMod"
+    ],
+    "client": [
+      "com.zombieapoc.client.ZombieApocClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
